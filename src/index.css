@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* WCAG 2.2: Visible focus for keyboard users (2.4.7) */
+:where(:focus-visible) {
+  outline: 2px solid oklch(62.3% 0.214 259.815);
+}
+
+/* WCAG 2.2: Respect reduced motion (2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.note-preview blockquote,
+.note-editor .ProseMirror blockquote {
+  border-left: 4px solid rgb(212, 212, 216);
+  background: rgb(249 250 251 / 0.5);
+  font-style: normal;
+  margin: 0.5em 0;
+  padding: 0.125rem 0 0.125rem 1rem;
+}
+
+.note-preview pre,
+.note-editor .ProseMirror pre {
+  background: rgb(229 231 235 / 0.8);
+  border: 1px solid rgb(209 213 219);
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  margin: 0.5em 0;
+  padding: 0.75rem 1rem;
+}
+
+.note-editor .ProseMirror pre code,
+.note-editor .ProseMirror pre code {
+  background: transparent;
+  border-radius: 0;
+  font-size: inherit;
+  padding: 0;
+}
