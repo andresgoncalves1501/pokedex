@@ -2,18 +2,18 @@
 
 A React + TypeScript + Vite Pokedex app with offline support (PWA).
 
-# Exercise requirements
+## Features
 
-- [x] List all pokemons with their respective names, pictures, Height, HP, Speed, Attack, Defense, and Types.
-- [x] Idenfify the ones that have or not been caught by me (+ caught date)
-- [x] Share any pokemon list with other people
-- [x] Access my pokdex with limited internet
-- [x] Overview of progres of pokemons catched
-- [x] Filter/Sort Pokemons by Name, Height, Types and Timestamp
-- [x] Remove one or multiple pokemons
-- [x] Attach a free-text note to each pokemon
-- [x] Alternate between different modes
-- [x] Export all pokemons from the pokedex to csv
+- List all Pokémon with their name, picture, height, HP, speed, attack, defense and types
+- Mark Pokémon as caught, with the date they were caught
+- Share any Pokémon list with other people
+- Works offline or with limited internet
+- Track your overall catch progress
+- Filter and sort by name, height, type and caught date
+- Remove one or multiple Pokémon at once
+- Attach a free-text note to each Pokémon
+- Switch between grid and list views
+- Export your Pokédex to CSV
 
 ## Requirements
 
